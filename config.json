@@ -1,0 +1,21 @@
+{
+  "orange_pi_ip": "10.66.104.143",
+  "unlock_duration_sec": 5,
+  "cooldown_period_sec": 10,
+  "recognition_tolerance": 0.5,
+  "recognition_model": "hog",
+  "frame_skip_rate": 3,
+  "liveness": {
+    "ear_threshold": 0.2,
+    "ear_consec_frames": 2
+  },
+  "multi_face_policy": "strict",
+  "assets": {
+    "font_path": "assets/fonts/Orbitron-VariableFont_wght.ttf",
+    "sounds": {
+      "access_granted": "assets/sounds/granted.mp3",
+      "access_denied": "assets/sounds/denied.mp3",
+      "enrollment_success": "assets/sounds/success.mp3"
+    }
+  }
+}
